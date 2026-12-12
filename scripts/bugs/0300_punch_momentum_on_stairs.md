@@ -2,12 +2,12 @@
 youtube_link: https://youtu.be/_3Vhii89xNk
 bug_report: https://us.forums.blizzard.com/en/overwatch/t/doomfists-rocket-punch-momentum-can-be-overriden-on-stairs/996772
 heroes:
-    - Anran
     - Ashe
     - Bastion
     - Brigitte
     - Domina
     - Hazard
+    - Hudson
     - Illari
     - "Jetpack Cat"
     - Lúcio
@@ -18,7 +18,6 @@ heroes:
     - Roadhog
     - Shion
     - Vendetta
-    - Venture
     - Venture
     - Winston
     - "Wrecking Ball"
@@ -31,7 +30,9 @@ on_hydra: true
 
 While some abilities like Brig's Whip or Vendetta's Dash can affect Doomfist's momentum in most situations, the effect is relatively minor. However, when Doomfist uses Rocket Punch to move up stairs and slopes, the abilities begin to have a more noticeable impact on the player's momentum. In some cases, they can even completely override Rocket Punch's movement for long enough to change or hinder its trajectory.
 
-The confirmed abilities list: Anran's Inferno Rush, Ashe's Coach Gun, Bastion's A-36 Tactical Grenade, Brigitte's Whip Shot, Domina's Sonic Repulsors, Hazard's Jagged Wall, Illari's Outburst, Jetpack Cat's Purr, Lúcio's Soundwave, Mauga's Overrun, Orisa's Javelin Spin, Pharah's Concussive Blast, Reinhardt's Shield Slam, Roadhog's ult, Shion's Joyride, Vendetta's Whirlwind Dash, Venture's ult, Venture's melee, Winston's ult, Wuyang's Guardian Wave.
+The confirmed abilities list: Ashe's Coach Gun, Bastion's A-36 Tactical Grenade, Brigitte's Whip Shot, Domina's Sonic Repulsors, Hazard's Jagged Wall, Illari's Outburst, Jetpack Cat's Purr, Lúcio's Soundwave, Mauga's Overrun, Orisa's Javelin Spin, Pharah's Concussive Blast, Reinhardt's Shield Slam, Roadhog's ult, Shion's Joyride, Vendetta's Whirlwind Dash, Venture's ult, Winston's ult, Wuyang's Guardian Wave.
+
+Resolved as of 09/12/26: Anran's Inferno Rush, Venture's melee.
 
 <!-- SPLIT -->
 

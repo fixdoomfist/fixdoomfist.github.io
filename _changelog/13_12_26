@@ -1,0 +1,12 @@
+Fixed bugs:
+- Domina stun lasts through punch. Shadowfix.
+- Camera clips into ground (funny one). Rest in piece to the only funny bug i've discovered.
+- Punch momentum staggered by melee. Fixed by removing knockback.
+
+Added bugs:
+- [Shoot while stunned!](/bugs/punch/shoot-in-stun/).
+- [Punch is unable to cancel Roughhouse](/bugs/punch/hudson-roughhouse/).
+- [Punch push](/bugs/ult/punch-push/).
+
+Removed bugs:
+- Punch pushing. Removed from "unsolved".

@@ -10,7 +10,7 @@ layout: bug_wiki
 on_hydra: false
 permalink: /bugs/slam/punch-override/
 short_name: Slam overrides punch knockback
-total_rank: 27
+total_rank: 28
 youtube_link: https://youtu.be/ngexJf_BJMY
 ---
 

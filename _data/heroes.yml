@@ -5,7 +5,7 @@
 - name: Anran
   portrait: /assets/images/heroes/Anran.png
   role: damage
-  bug_count: 2
+  bug_count: 1
 - name: Ashe
   portrait: /assets/images/heroes/Ashe.png
   role: damage
@@ -37,11 +37,11 @@
 - name: Domina
   portrait: /assets/images/heroes/Domina.png
   role: tank
-  bug_count: 2
+  bug_count: 1
 - name: Doomfist
   portrait: /assets/images/heroes/Doomfist.png
   role: tank
-  bug_count: 14
+  bug_count: 15
 - name: D.Va
   portrait: /assets/images/heroes/D.Va.png
   role: tank
@@ -70,6 +70,10 @@
   portrait: /assets/images/heroes/Hazard.png
   role: tank
   bug_count: 1
+- name: Hudson
+  portrait: /assets/images/heroes/Hudson.png
+  role: damage
+  bug_count: 2
 - name: Illari
   portrait: /assets/images/heroes/Illari.png
   role: support
@@ -189,7 +193,7 @@
 - name: Venture
   portrait: /assets/images/heroes/Venture.png
   role: damage
-  bug_count: 2
+  bug_count: 1
 - name: Widowmaker
   portrait: /assets/images/heroes/Widowmaker.png
   role: damage

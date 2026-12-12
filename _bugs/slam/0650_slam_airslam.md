@@ -12,7 +12,7 @@ layout: bug_wiki
 on_hydra: partly
 permalink: /bugs/slam/airslam/
 short_name: Airslam
-total_rank: 6
+total_rank: 5
 youtube_link: https://youtu.be/elni2zzsJJI
 ---
 

@@ -247,7 +247,7 @@ if generate_changelog.lower() == "yes":
                 bug_text = bug.split('---')
                 yaml_data = yaml.safe_load(bug_text[1])
                 name = yaml_data["short_name"]
-                changelog += f"\n- {name}"
+                changelog += f"\n- {name}."
     if new_files_final:
         if not first:
             changelog += "\n\n"
@@ -265,7 +265,7 @@ if generate_changelog.lower() == "yes":
                 file_id = file_tags[0]
                 permalink_path_md = '-'.join(file_tags[2:])
                 permalink_final = permalink_path_md.split(".")[0]
-                changelog += f"\n- [{name}]({fr"/bugs/{file_tags[1]}/{permalink_final}/"})"
+                changelog += f"\n- [{name}]({fr"/bugs/{file_tags[1]}/{permalink_final}/"})."
     if deleted_files_final:
         if not first:
             changelog += "\n\n"
@@ -283,7 +283,7 @@ if generate_changelog.lower() == "yes":
                 file_id = file_tags[0]
                 permalink_path_md = '-'.join(file_tags[2:])
                 permalink_final = permalink_path_md.split(".")[0]
-                changelog += f"\n- {name}"
+                changelog += f"\n- {name}."
 
 
     # write n shi

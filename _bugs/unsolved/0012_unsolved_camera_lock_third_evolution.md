@@ -1,5 +1,5 @@
 ---
-ability_rank: 5
+ability_rank: 4
 credit: Goose
 heroes: Doomfist
 heroes_affected: 1
