@@ -10,6 +10,11 @@
         <link rel="stylesheet" href="/assets/css/bug_wiki.css">
     </head>
     <body>
+        {% assign page_url = page.url | split: "/" %}
+        {% assign parent = page_url | pop | join: "/" | append: "/" %}
+        <a href="{{parent}}" class="back-btn">&lt;--</span></a>
+        <a href="/" class="home-btn">~</span></a>
+        <div class="pad-title"></div>
         <div class="wiki-box">
             <div class="title_div"><h1><span class="title">{{page.short_name}}</span></h1></div>
             {% if content contains '<!-- SPLIT -->' %}

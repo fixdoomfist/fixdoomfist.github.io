@@ -31,6 +31,31 @@ body {
     background: $color-foreground-dt;
 }
 
+.back-btn {
+    position: absolute;
+    top: 0.97rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 1.9rem;
+    padding: 0.2rem 1rem;
+    border: dotted;
+    border-color: $color-background-dt;
+    background: none;
+    color: $color-text-dt;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    font-variant-ligatures: none;
+}
+
+.pad {
+    padding: 2.43rem;
+}
+
+.pad-title {
+    padding: 0rem;
+}
+
 .columns {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -134,6 +159,10 @@ label:has(input:checked) {
 }
 
 @media (hover: none) and (pointer: coarse), (max-width: 1000px) {
+    .pad-title {
+        padding: 2.43rem;
+    }
+
     .columns {
         grid-template-columns: 1fr;
     }

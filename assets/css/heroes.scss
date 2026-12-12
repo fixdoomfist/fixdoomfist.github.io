@@ -4,7 +4,39 @@
 @import "style";
 
 body {
-    background: linear-gradient(90deg, $color-foreground-dt 0%, $color-background-dt 14%, $color-background-dt 86%, $color-foreground-dt 100%);
+    background: linear-gradient(90deg, $color-foreground-dt 10%, $color-background-dt 13%, $color-background-dt 87%, $color-foreground-dt 90%);
+}
+
+.back-btn {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    font-size: 1.9rem;
+    padding: 0.5rem 1rem;
+    border: dotted;
+    border-color: $color-background-dt;
+    background: none;
+    color: $color-text-dt;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    font-variant-ligatures: none;
+}
+
+.home-btn {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    font-size: 1.9rem;
+    padding: 0.5rem 1rem;
+    border: dotted;
+    border-color: $color-background-dt;
+    background: none;
+    color: $color-text-dt;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    font-variant-ligatures: none;
 }
 
 .hero-grid {
@@ -27,7 +59,6 @@ body {
     transition: transform 0.2s, box-shadow 0.2s;
     text-decoration: none;
     font-family: sans-serif;
-    color: black;
     outline: none;
     -webkit-tap-highlight-color: transparent;
 }
@@ -63,4 +94,14 @@ body {
     font-weight: bold;
     font-size: 1.25rem;
     outline: none;
+}
+
+@media (hover: none) and (pointer: coarse), (max-width: 1000px) {
+    .back-btn {
+        visibility: hidden;
+    }
+
+    .home-btn {
+        visibility: hidden;
+    }
 }

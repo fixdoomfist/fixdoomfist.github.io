@@ -10,6 +10,10 @@
         <link rel="stylesheet" href="/assets/css/hero_bugs.css">
     </head>
     <body>
+        {% assign page_url = page.url | split: "/" %}
+        {% assign parent = page_url | pop | join: "/" | append: "/" %}
+        <a href="{{parent}}" class="back-btn">&lt;--</span></a>
+        <a href="/" class="home-btn">~</span></a>
         <div class="wiki-box">
             {% assign bug_count = 0 %}
             {% for bug in site.bugs %}
