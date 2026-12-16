@@ -233,14 +233,22 @@ if generate_changelog.lower() == "yes":
     print("Files deleted: ", deleted_files_final)
     print("Files renamed: ", renamed_files)  # for now unused, just in case
 
-    time = datetime.now().strftime("%d_%m_%y")
+    time = datetime.now()
+    file_name_time_format = time.strftime("%d_%m_%y")
+    yaml_time_format = time.strftime("%Y-%m-%d %H:%M:%S")
 
     # make the changelog file template
-    changelog = ""
+    changelog = \
+f"""---
+date: {yaml_time_format}
+title: Example
+---
+
+"""
     first = True
     if fixed_final:
         first = False
-        changelog += "Fixed bugs:"
+        changelog += "**Fixed bugs:**"
         for fix in fixed_final:
             with open(fix, "r") as f:
                 bug = f.read()
@@ -252,7 +260,7 @@ if generate_changelog.lower() == "yes":
         if not first:
             changelog += "\n\n"
         first = False
-        changelog += "Added bugs:"
+        changelog += "**Added bugs:**"
         for add in new_files_final:
             with open(add, "r") as f:
                 bug = f.read()
@@ -270,7 +278,7 @@ if generate_changelog.lower() == "yes":
         if not first:
             changelog += "\n\n"
         first = False
-        changelog += "Removed bugs:"
+        changelog += "**Removed bugs:**"
         for dlt in deleted_files_final:
             with open(dlt, "r") as f:
                 bug = f.read()
@@ -288,12 +296,12 @@ if generate_changelog.lower() == "yes":
 
     # write n shi
     if changelog:
-        file_name = fr"{root_dir}/_changelog/{time}"
+        file_name = fr"{root_dir}/_changelog/{file_name_time_format}.md"
         if Path(file_name).exists():
             count = 1
             while Path(file_name).exists():
                 count += 1
-                file_name = fr"{root_dir}/_changelog/{time}_{count}"
+                file_name = fr"{root_dir}/_changelog/{file_name_time_format}_{count}.md"
         with open(file_name, "w+") as f:
             f.write(changelog)
 

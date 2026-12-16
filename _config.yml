@@ -4,6 +4,8 @@ collections:
     permalink: /heroes/:path/
   bugs:
     output: true
+  changelog:
+    output: false
 
 sass:
   silence_deprecations: ["import", "global-builtin"]

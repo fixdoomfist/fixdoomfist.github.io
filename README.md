@@ -9,8 +9,9 @@ All the hero and bug pages are generated automatically using my own script in /s
 
 # TODO
 
-0. make actually good sorting in hero bug list
-1. intended bugs:
+0. refactor generate.py
+1. make actually good sorting in hero bug list
+2. intended bugs:
     1. punch movement override
     2. no punch LOS checks between targets
     3. stalemate 180deg angles

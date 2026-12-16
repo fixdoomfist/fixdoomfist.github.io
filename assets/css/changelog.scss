@@ -1,0 +1,48 @@
+---
+---
+
+@import "style";
+
+body {
+    display: flex;
+    margin: 0;
+    background: $color-foreground-dt;
+    color: $color-text-dt;
+    justify-content: center;
+}
+
+.changelog {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: 25% 75%;
+    width: 100%;
+}
+
+.changelog > h2 {
+    text-align: right;
+    color: $color-background-dt;
+}
+
+article {
+    background: $color-foreground-dt;
+}
+
+a {
+    color: $color-text-dt;
+    text-decoration-color: $color-background-dt;
+}
+
+a:hover {
+    color: $color-text-red;
+}
+
+@media (hover: none) and (pointer: coarse), (max-width: 1000px) {
+    .changelog {
+        grid-template-columns: 100%;
+        max-width: 90%;
+    }
+
+    .changelog > h2 {
+        text-align: center;
+    }
+}

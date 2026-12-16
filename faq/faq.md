@@ -8,7 +8,7 @@ permalink: /faq/
 
 # When were the bugs last tested?
 
-The website is up-to-date as of 06/10/2026. All the bugs have been confirmed on the S5 release patch.
+The website is up-to-date as of 11/12/2026. All the bugs have been confirmed on the S6 release patch.
 
 # Why?
 

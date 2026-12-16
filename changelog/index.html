@@ -1,0 +1,27 @@
+---
+layout: null
+title: FixDoomfist | Changelog
+---
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>FixDoomfist | {{ page.short_name }}</title>
+        {% include style.html %}
+        <link rel="stylesheet" href="/assets/css/changelog.css">
+    </head>
+    <body>
+        {% assign changelog = site.changelog | sort: "date" %}
+        <div class="changelog">
+            {% for entry in changelog %}
+                <h2>{{ entry.date | date_to_string }}</h2>
+                <article>
+                    <h2>{{ entry.title }}</h2>
+                    {{ entry.content }}
+                </article>
+            {% endfor %}
+        </div>
+    </body>
+</html>
+
