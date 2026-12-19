@@ -14,7 +14,7 @@ title: FixDoomfist | Bugs | Hydra
     <body>
         <div class="columns">
             {% for bug in site.bugs %}
-                {% if bug.on_hydra != true %}
+                {% unless bug.relative_path contains "unsolved/" or bug.relative_path contains "intended/" or bug.on_hydra == true %}
                     <a href="{{bug.permalink}}">
                         {% assign hero_count = bug.heroes | uniq | size %}
                         <div class="card">
@@ -40,7 +40,7 @@ title: FixDoomfist | Bugs | Hydra
                             </div>
                         </div>
                     </a>
-                {% endif %}
+                {% endunless %}
             {% endfor %}
         </div>
     </body>
