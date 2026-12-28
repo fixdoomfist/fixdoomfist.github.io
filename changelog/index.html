@@ -12,7 +12,7 @@ title: FixDoomfist | Changelog
         <link rel="stylesheet" href="/assets/css/changelog.css">
     </head>
     <body>
-        {% assign changelog = site.changelog | sort: "date" %}
+        {% assign changelog = site.changelog | sort: "date" | reverse %}
         <div class="changelog">
             {% for entry in changelog %}
                 <h2>{{ entry.date | date_to_string }}</h2>
