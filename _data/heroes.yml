@@ -113,7 +113,7 @@
 - name: Mei
   portrait: /assets/images/heroes/Mei.png
   role: damage
-  bug_count: 4
+  bug_count: 5
 - name: Mercy
   portrait: /assets/images/heroes/Mercy.png
   role: support

@@ -4,7 +4,9 @@ bug_report:
 - https://us.forums.blizzard.com/en/overwatch/t/doomfists-rocket-punch-goes-through-meis-ice-block/992282
 - https://us.forums.blizzard.com/en/overwatch/t/doomfist%E2%80%99s-rocket-punch-goes-through-mei%E2%80%99s-ice-block-cont/1052317
 credit: The Hydra List
-heroes: Mei
+heroes:
+- Mei
+- Mei
 heroes_affected: 1
 id: '2000'
 last_tested: 12/08/26
