@@ -10,7 +10,7 @@ import yaml
 ROOT_DIR = Path(__file__).resolve().parent.parent
 ASSETS_DIR = Path(ROOT_DIR, "assets")
 ASSETS_IMAGE_DIR = Path(ROOT_DIR, "assets", "images", "heroes")
-SCRIPTS_DIR = Path(ROOT_DIR, "scripts")
+BACKEND_DIR = Path(ROOT_DIR, ".backend")
 DATA_DIR = Path(ROOT_DIR, "_data")
 BUGS_DIR = Path(ROOT_DIR, "_bugs")
 SASS_DIR = Path(ROOT_DIR, "_sass")
@@ -38,7 +38,7 @@ sys.excepthook = hook
 
 # this sorts bugs numerically. the number in files represent the rank of the bug (i.e. how game-breaking it is).
 files = sorted(
-    Path(SCRIPTS_DIR, "bugs").iterdir(),
+    Path(BACKEND_DIR, "bugs").iterdir(),
     key=lambda p: int("".join(filter(str.isdigit, p.name)) or 0),
 )
 
@@ -91,7 +91,7 @@ def fetch_hero_data(download_status):
         hero_count = len(data)
         data_yaml, hero_names = [], []
         for hero in data:
-            print(f"Gathering data: {hero['name']}")
+            log.debug(f"Gathering data: {hero['name']}")
             data_yaml.append({
                 "name": hero['name'],
                 "portrait": fr"/assets/images/heroes/{hero['name']}.png",
@@ -254,8 +254,8 @@ def write_bug_data(count_dict, hero_count, data_yaml):
 # generate changelog in _changelog. only do before commits
 def generate_changelog():
     bugs = [str(x) for x in list(files)]
-    fixed = str(Path(SCRIPTS_DIR, "fixed_bugs").iterdir())
-    deleted = str(Path(SCRIPTS_DIR, "archive").iterdir())
+    fixed = str(Path(BACKEND_DIR, "fixed_bugs").iterdir())
+    deleted = str(Path(BACKEND_DIR, "archive").iterdir())
 
     # check upstream for new files
     upstream_bugs = subprocess.run(["git", "ls-tree", "--name-only", "origin/main", "--", fr"{ROOT_DIR!s}/scripts/bugs/"], capture_output=True, text=True, check=False)
