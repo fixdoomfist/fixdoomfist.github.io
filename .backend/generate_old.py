@@ -1,3 +1,6 @@
+# this was the script i used for generating pages and data.
+# it is now rewritten as build.py. this is kept as of now as a contingency.
+
 import os
 import re
 import json

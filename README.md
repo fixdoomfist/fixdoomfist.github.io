@@ -9,7 +9,6 @@ All the hero and bug pages are generated automatically using my own script in /s
 
 # TODO
 
-0. refactor generate.py
 1. make actually good sorting in hero bug list
 2. fully test the payload variation of camera ult camera lock
 3. intended bugs:
